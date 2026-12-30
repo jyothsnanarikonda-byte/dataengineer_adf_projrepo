@@ -294,7 +294,7 @@
 				}
 			},
 			{
-				"name": "Switch1",
+				"name": "check sourcesystem",
 				"type": "Switch",
 				"dependsOn": [
 					{
